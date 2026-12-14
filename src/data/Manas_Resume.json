@@ -10,6 +10,13 @@
     },
     "Experience": [
       {
+        "Job Title": "Full stack software engineer",
+        "Company": "Self-employed",
+        "Start Date": "Feb 2026",
+        "Description": "Built full-stack web applications using React, Next.js, Node.js, and AWS, delivering scalable solutions for business and customer-facing workflows. Integrated OpenAI APIs into web applications to develop AI-powered features, workflow automation, and conversational experiences. Developed context-aware AI assistants using prompt engineering and structured application data to deliver accurate responses. Designed and implemented backend APIs using Node.js and FastAPI to connect AI services with modern web applications. Collaborated directly with clients from requirements gathering through deployment, translating business needs into reliable technical solutions.",
+        "End Date": "Present"
+      },
+      {
         "Job Title": "Inventory Supervisor - Pharmacy Technician",
         "Company": "Rite-Aid Central Fill",
         "Start Date": "Jun 2023",
@@ -79,6 +86,11 @@
     ],
     "Languages": ["English", "Hindi", "Gujarati"],
     "Projects": [
+      {
+        "Project Name": "Spendie",
+        "Description": "Spendie helps teams track costs, ownership, and renewal dates for every tool they use with no bank connections or credit card scanning, just a clear shared view of what you're actually paying for.",
+        "Link": "https://spendie-manage.vercel.app/"
+      },
       {
         "Project Name": "Exclusive Clothes Showroom",
         "Description": "Developed an Android application for a clothes showroom using Java and Firebase, facilitating customer subscription management.",

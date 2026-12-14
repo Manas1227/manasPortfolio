@@ -28,6 +28,27 @@ export type ExperienceItem = {
 export type TimelineItem = EducationItem | ExperienceItem;
 
 export const timeline: TimelineItem[] = [
+    {
+    type: "experience",
+    totalPeriod: "February 2026 - Present",
+    organization: "Self-employed",
+    orgUrl: "https://spendie-manage.vercel.app/",
+    orgLocation: "Marlton, NJ",
+    orgLogo: "/timeline/spendie.svg",
+    role: [
+      {
+        title: "Full-stack Software Engineer",
+        period: "February 2026 - Present",
+        description: [
+            "Built full-stack web applications using React, Next.js, Node.js, and AWS, delivering scalable solutions for business and customer-facing workflows.",
+            "Integrated OpenAI APIs into web applications to develop AI-powered features, workflow automation, and conversational experiences.",
+            "Developed context-aware AI assistants using prompt engineering and structured application data to deliver accurate responses.",
+            "Designed and implemented backend APIs using Node.js and FastAPI to connect AI services with modern web applications.",
+            "Collaborated directly with clients from requirements gathering through deployment, translating business needs into reliable technical solutions.",
+        ],
+      },
+    ],
+  },
   {
     type: "experience",
     totalPeriod: "January 2023 – October 2025",

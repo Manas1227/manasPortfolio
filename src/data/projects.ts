@@ -7,6 +7,12 @@ export type Project = {
 
 export const projects: Project[] = [
     {
+        title: "Spendie",
+        description: "Spendie helps teams track costs, ownership, and renewal dates for every tool they use with no bank connections or credit card scanning, just a clear shared view of what you're actually paying for.",
+        techStack: ["Next.js", "Tailwind CSS", "Neon Auth", "Vercel", "Resend", "Claude"],
+        githubLink: "https://spendie-manage.vercel.app/"
+    },
+    {
         title: "Personal Portfolio Website",
         description: "A personal portfolio website built with Next.js and Tailwind CSS to showcase my projects and skills.",
         techStack: ["Next.js", "Tailwind CSS", "Framer Motion", "Resend"],
